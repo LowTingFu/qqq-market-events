@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QQQ: how we got here</title>
+<meta name="description" content="QQQ daily chart since 2020 with major market events and IBD-style market status.">
+<meta name="theme-color" content="#0b0f14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b0f14'/%3E%3Cpath d='M4 24l8-9 5 5 11-13' fill='none' stroke='%234da3ff' stroke-width='3'/%3E%3Ccircle cx='28' cy='7' r='3.2' fill='%23ffd84d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="title">
+    <h1>QQQ <span>how we got here</span></h1>
+    <p class="sub">Major market events and IBD-style market status, Jan 2020 to today</p>
+  </div>
+  <div class="quote" id="quote" aria-live="polite"></div>
+</header>
+
+<section class="statusbar" id="status" aria-live="polite"></section>
+
+<section class="controls" aria-label="Chart controls">
+  <div class="seg" id="seg-type" role="group" aria-label="Chart type">
+    <button data-v="candle" class="on">Candles</button><button data-v="line">Line</button>
+  </div>
+  <div class="seg" id="seg-scale" role="group" aria-label="Price scale">
+    <button data-v="lin" class="on">Linear</button><button data-v="log">Log</button>
+  </div>
+  <div class="seg" id="seg-range" role="group" aria-label="Range">
+    <button data-v="3M">3M</button><button data-v="6M">6M</button><button data-v="1Y">1Y</button><button data-v="2Y">2Y</button><button data-v="ALL" class="on">All</button>
+  </div>
+  <label class="chip tog"><input type="checkbox" id="tg-vol" checked><span>Volume</span></label>
+  <label class="chip tog"><input type="checkbox" id="tg-ibd" checked><span>IBD layer</span></label>
+</section>
+
+<section class="legend" id="legend" aria-label="Event categories (click to filter)"></section>
+
+<main class="chartwrap">
+  <div id="chart"></div>
+  <div id="overlay"></div>
+  <div id="loading">Loading chart…</div>
+</main>
+
+<div id="card" class="card" role="dialog" aria-live="polite" hidden></div>
+
+<section class="recent">
+  <h2>Latest events</h2>
+  <ul id="recent"></ul>
+</section>
+
+<footer>
+  <p>Prices: Yahoo Finance (unadjusted daily close), refreshed each US weekday after the close. Event write-ups were researched by Grok Bot; most 2025–2026 facts come from search summaries, so verify before relying on them.
+  IBD layer: <b>IBD published</b> markers are calls cited from Investor's Business Daily; <b>computed</b> markers are derived from Nasdaq data with a simplified version of IBD's rules and may differ from IBD's actual calls. Not investment advice.</p>
+  <p><a href="https://github.com/LowTingFu/qqq-market-events">Source &amp; data on GitHub</a> · Charts by <a href="https://www.tradingview.com/lightweight-charts/">TradingView Lightweight Charts</a></p>
+</footer>
+
+<script src="vendor/lightweight-charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

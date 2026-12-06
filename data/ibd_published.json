@@ -1,0 +1,50 @@
+[
+ {
+  "date": "2020-02-25",
+  "type": "corr",
+  "writeup": "IBD (24 Mar 2020) dates the coronavirus crash to Feb 25.",
+  "source": "https://www.investors.com/how-to-invest/investors-corner/follow-through-signals-market-uptrend/"
+ },
+ {
+  "date": "2020-04-06",
+  "type": "ftd",
+  "writeup": "Nasdaq +7.3% on higher volume; IBD turned the market outlook positive.",
+  "source": "https://www.marketwatch.com/podcasts/barrons-live/ibd-interpreting-market-timing-signals-in-times-of-uncertainty/e1dbf5fb-acb6-4c2d-aa71-ffa4189d38bf"
+ },
+ {
+  "date": "2023-01-06",
+  "type": "ftd",
+  "writeup": "Nasdaq +2.6% on higher volume; IBD moved to Confirmed uptrend (IBD page paywalled; date from search summary).",
+  "source": "https://apnews.com/article/inflation-business-financial-markets-827ce5cae1546ac5eda8fc01a4519d81"
+ },
+ {
+  "date": "2025-02-27",
+  "type": "corr",
+  "writeup": "IBD's Apr 22, 2025 note says it is the first confirmed uptrend since Feb 27.",
+  "source": "https://www.investors.com/market-trend/the-big-picture/stock-market-powers-higher-nasdaq-sp500-confirm-new-rally-attempts/"
+ },
+ {
+  "date": "2025-04-22",
+  "type": "ftd",
+  "writeup": "Nasdaq +2.7% and S&P 500 +2.5% on higher volume; both indexes confirmed.",
+  "source": "https://www.investors.com/market-trend/the-big-picture/stock-market-powers-higher-nasdaq-sp500-confirm-new-rally-attempts/"
+ },
+ {
+  "date": "2026-04-08",
+  "type": "ftd",
+  "writeup": "S&P 500 +2.5% on higher volume (Nasdaq missed the volume test); IBD raised exposure 0–20% to 20–40%.",
+  "source": "https://www.investors.com/market-trend/the-big-picture/stock-market-issues-first-key-uptrend-confirmation-of-2026/"
+ },
+ {
+  "date": "2026-11-11",
+  "type": "ftd",
+  "writeup": "Nasdaq +1.6% on higher volume on day 4 of the rally attempt; IBD raised exposure but flagged yellow flags.",
+  "source": "https://www.investors.com/how-to-invest/investors-corner/stock-market-analysis-nasdaq-follow-through-day/"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "ftd",
+  "writeup": "IBD's Dec 2 column calls it a 'new confirmed uptrend'; the Nov 30 FTD date comes from a search summary (page paywalled).",
+  "source": "https://www.investors.com/market-trend/the-big-picture/stock-market-today-dow-nasdaq-small-caps-rise-bullish-trait-anthropic-chart/"
+ }
+]

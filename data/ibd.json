@@ -1,0 +1,524 @@
+{
+ "current": {
+  "status": "Confirmed uptrend",
+  "since": "2026-11-30",
+  "origin": "IBD published",
+  "label": "FTD",
+  "ixic_close": 24186.78,
+  "ixic_date": "2026-12-04",
+  "dist_days": 0,
+  "dist_dates": []
+ },
+ "markers": [
+  {
+   "date": "2020-02-24",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 25 sessions (computed).",
+   "source": null,
+   "ixic_close": 9221.28,
+   "ixic_chg": -3.71
+  },
+  {
+   "date": "2020-02-25",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "IBD published",
+   "writeup": "IBD (24 Mar 2020) dates the coronavirus crash to Feb 25.",
+   "source": "https://www.investors.com/how-to-invest/investors-corner/follow-through-signals-market-uptrend/",
+   "ixic_close": 8965.61,
+   "ixic_chg": -2.77
+  },
+  {
+   "date": "2020-04-06",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "IBD published",
+   "writeup": "Nasdaq +7.3% on higher volume; IBD turned the market outlook positive.",
+   "source": "https://www.marketwatch.com/podcasts/barrons-live/ibd-interpreting-market-timing-signals-in-times-of-uncertainty/e1dbf5fb-acb6-4c2d-aa71-ffa4189d38bf",
+   "ixic_close": 7913.24,
+   "ixic_chg": 7.33
+  },
+  {
+   "date": "2020-08-11",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 25 sessions (computed).",
+   "source": null,
+   "ixic_close": 10782.82,
+   "ixic_chg": -1.69
+  },
+  {
+   "date": "2020-09-08",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 10.0% below its high (computed).",
+   "source": null,
+   "ixic_close": 10847.69,
+   "ixic_chg": -4.11
+  },
+  {
+   "date": "2020-09-14",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 4 of rally attempt: Nasdaq up 1.9% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 11056.65,
+   "ixic_chg": 1.87
+  },
+  {
+   "date": "2020-09-18",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Undercut the rally-attempt low (computed).",
+   "source": null,
+   "ixic_close": 10793.28,
+   "ixic_chg": -1.07
+  },
+  {
+   "date": "2020-10-12",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 13 of rally attempt: Nasdaq up 2.6% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 11876.26,
+   "ixic_chg": 2.56
+  },
+  {
+   "date": "2020-10-30",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 8.1% below its high (computed).",
+   "source": null,
+   "ixic_close": 10911.59,
+   "ixic_chg": -2.45
+  },
+  {
+   "date": "2020-11-05",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 4 of rally attempt: Nasdaq up 2.6% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 11890.93,
+   "ixic_chg": 2.59
+  },
+  {
+   "date": "2021-02-25",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 25 sessions (computed).",
+   "source": null,
+   "ixic_close": 13119.43,
+   "ixic_chg": -3.52
+  },
+  {
+   "date": "2021-03-04",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 9.7% below its high (computed).",
+   "source": null,
+   "ixic_close": 12723.47,
+   "ixic_chg": -2.11
+  },
+  {
+   "date": "2021-03-26",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 14 of rally attempt: S&P 500 up 1.7% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 13138.73,
+   "ixic_chg": 1.24
+  },
+  {
+   "date": "2021-05-10",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 25 sessions (computed).",
+   "source": null,
+   "ixic_close": 13401.86,
+   "ixic_chg": -2.55
+  },
+  {
+   "date": "2022-01-18",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 9.7% below its high (computed).",
+   "source": null,
+   "ixic_close": 14506.9,
+   "ixic_chg": -2.6
+  },
+  {
+   "date": "2022-02-08",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 8 of rally attempt: Nasdaq up 1.3% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 14194.45,
+   "ixic_chg": 1.28
+  },
+  {
+   "date": "2022-02-22",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 9 sessions (computed).",
+   "source": null,
+   "ixic_close": 13381.52,
+   "ixic_chg": -1.23
+  },
+  {
+   "date": "2022-02-23",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Undercut the rally-attempt low (computed).",
+   "source": null,
+   "ixic_close": 13037.49,
+   "ixic_chg": -2.57
+  },
+  {
+   "date": "2022-03-18",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 4 of rally attempt: Nasdaq up 2.0% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 13893.84,
+   "ixic_chg": 2.05
+  },
+  {
+   "date": "2022-04-11",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 8.3% below its high (computed).",
+   "source": null,
+   "ixic_close": 13411.96,
+   "ixic_chg": -2.18
+  },
+  {
+   "date": "2022-05-17",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 4 of rally attempt: Nasdaq up 2.8% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 11984.52,
+   "ixic_chg": 2.76
+  },
+  {
+   "date": "2022-05-20",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Undercut the rally-attempt low (computed).",
+   "source": null,
+   "ixic_close": 11354.62,
+   "ixic_chg": -0.3
+  },
+  {
+   "date": "2022-06-23",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 4 of rally attempt: Nasdaq up 1.6% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 11232.19,
+   "ixic_chg": 1.62
+  },
+  {
+   "date": "2022-07-26",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 22 sessions (computed).",
+   "source": null,
+   "ixic_close": 11562.57,
+   "ixic_chg": -1.87
+  },
+  {
+   "date": "2022-08-29",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 8.5% below its high (computed).",
+   "source": null,
+   "ixic_close": 12017.67,
+   "ixic_chg": -1.02
+  },
+  {
+   "date": "2022-10-21",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 5 of rally attempt: Nasdaq up 2.3% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 10859.72,
+   "ixic_chg": 2.31
+  },
+  {
+   "date": "2022-11-29",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 25 sessions (computed).",
+   "source": null,
+   "ixic_close": 10983.78,
+   "ixic_chg": -0.59
+  },
+  {
+   "date": "2022-12-19",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 8.2% below its high (computed).",
+   "source": null,
+   "ixic_close": 10546.03,
+   "ixic_chg": -1.49
+  },
+  {
+   "date": "2023-01-06",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "IBD published",
+   "writeup": "Nasdaq +2.6% on higher volume; IBD moved to Confirmed uptrend (IBD page paywalled; date from search summary).",
+   "source": "https://apnews.com/article/inflation-business-financial-markets-827ce5cae1546ac5eda8fc01a4519d81",
+   "ixic_close": 10569.29,
+   "ixic_chg": 2.56
+  },
+  {
+   "date": "2023-03-10",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 8.7% below its high (computed).",
+   "source": null,
+   "ixic_close": 11138.89,
+   "ixic_chg": -1.76
+  },
+  {
+   "date": "2023-03-29",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 13 of rally attempt: Nasdaq up 1.8% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 11926.24,
+   "ixic_chg": 1.79
+  },
+  {
+   "date": "2023-05-03",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 24 sessions (computed).",
+   "source": null,
+   "ixic_close": 12025.33,
+   "ixic_chg": -0.46
+  },
+  {
+   "date": "2023-09-26",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 9.0% below its high (computed).",
+   "source": null,
+   "ixic_close": 13063.61,
+   "ixic_chg": -1.57
+  },
+  {
+   "date": "2023-11-01",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 4 of rally attempt: Nasdaq up 1.6% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 13061.47,
+   "ixic_chg": 1.64
+  },
+  {
+   "date": "2024-01-02",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 25 sessions (computed).",
+   "source": null,
+   "ixic_close": 14765.94,
+   "ixic_chg": -1.63
+  },
+  {
+   "date": "2024-07-30",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 8.0% below its high (computed).",
+   "source": null,
+   "ixic_close": 17147.42,
+   "ixic_chg": -1.28
+  },
+  {
+   "date": "2024-08-13",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 4 of rally attempt: Nasdaq up 2.4% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 17187.61,
+   "ixic_chg": 2.43
+  },
+  {
+   "date": "2024-09-06",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 17 sessions (computed).",
+   "source": null,
+   "ixic_close": 16690.83,
+   "ixic_chg": -2.55
+  },
+  {
+   "date": "2025-02-27",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "IBD published",
+   "writeup": "IBD's Apr 22, 2025 note says it is the first confirmed uptrend since Feb 27.",
+   "source": "https://www.investors.com/market-trend/the-big-picture/stock-market-powers-higher-nasdaq-sp500-confirm-new-rally-attempts/",
+   "ixic_close": 18544.42,
+   "ixic_chg": -2.78
+  },
+  {
+   "date": "2025-04-22",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "IBD published",
+   "writeup": "Nasdaq +2.7% and S&P 500 +2.5% on higher volume; both indexes confirmed.",
+   "source": "https://www.investors.com/market-trend/the-big-picture/stock-market-powers-higher-nasdaq-sp500-confirm-new-rally-attempts/",
+   "ixic_close": 16300.42,
+   "ixic_chg": 2.71
+  },
+  {
+   "date": "2025-10-03",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 25 sessions (computed).",
+   "source": null,
+   "ixic_close": 22780.51,
+   "ixic_chg": -0.28
+  },
+  {
+   "date": "2026-03-20",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 9.6% below its high. A secondary source says IBD had \"Market in Correction\" by late March 2026; its exact start date was not found (computed).",
+   "source": "https://www.parkwoodcapitalllc.com/blog-sp-1111434780/2033-market-in-correction-what-to-do-now",
+   "ixic_close": 21647.61,
+   "ixic_chg": -2.01
+  },
+  {
+   "date": "2026-04-08",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "IBD published",
+   "writeup": "S&P 500 +2.5% on higher volume (Nasdaq missed the volume test); IBD raised exposure 0–20% to 20–40%.",
+   "source": "https://www.investors.com/market-trend/the-big-picture/stock-market-issues-first-key-uptrend-confirmation-of-2026/",
+   "ixic_close": 22634.99,
+   "ixic_chg": 2.8
+  },
+  {
+   "date": "2026-06-17",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 25 sessions (computed).",
+   "source": null,
+   "ixic_close": 26021.66,
+   "ixic_chg": -1.34
+  },
+  {
+   "date": "2026-07-28",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 8.2% below its high (computed).",
+   "source": null,
+   "ixic_close": 24876.91,
+   "ixic_chg": -0.22
+  },
+  {
+   "date": "2026-08-04",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "computed",
+   "writeup": "Day 4 of rally attempt: S&P 500 up 1.8% on higher volume (computed).",
+   "source": null,
+   "ixic_close": 26584.99,
+   "ixic_chg": 2.59
+  },
+  {
+   "date": "2026-09-08",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 24 sessions (computed).",
+   "source": null,
+   "ixic_close": 26421.41,
+   "ixic_chg": -0.32
+  },
+  {
+   "date": "2026-11-02",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Nasdaq closed 8.8% below its high (computed).",
+   "source": null,
+   "ixic_close": 25164.31,
+   "ixic_chg": -1.07
+  },
+  {
+   "date": "2026-11-11",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "IBD published",
+   "writeup": "Nasdaq +1.6% on higher volume on day 4 of the rally attempt; IBD raised exposure but flagged yellow flags.",
+   "source": "https://www.investors.com/how-to-invest/investors-corner/stock-market-analysis-nasdaq-follow-through-day/",
+   "ixic_close": 25466.19,
+   "ixic_chg": 1.6
+  },
+  {
+   "date": "2026-11-19",
+   "label": "Correction",
+   "status": "Market in correction",
+   "origin": "computed",
+   "writeup": "Undercut the rally-attempt low (computed).",
+   "source": null,
+   "ixic_close": 23879.2,
+   "ixic_chg": -2.25
+  },
+  {
+   "date": "2026-11-30",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "IBD published",
+   "writeup": "IBD's Dec 2 column calls it a 'new confirmed uptrend'; the Nov 30 FTD date comes from a search summary (page paywalled).",
+   "source": "https://www.investors.com/market-trend/the-big-picture/stock-market-today-dow-nasdaq-small-caps-rise-bullish-trait-anthropic-chart/",
+   "ixic_close": 24479.21,
+   "ixic_chg": 1.45
+  }
+ ]
+}
