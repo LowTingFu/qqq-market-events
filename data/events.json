@@ -636,11 +636,23 @@
   "note": ""
  },
  {
+  "date": "2026-12-03",
+  "label": "NSA encryption warning",
+  "category": "AI/Tech",
+  "writeup": "The NSA, with CISA and the National Cyber Director, urged a faster shift to post-quantum encryption after AI labs disclosed discoveries that could weaken some cryptography in use today; Amazon, Apple, Google, Microsoft, OpenAI and Anthropic backed the call. Cybersecurity stocks soared on Thursday, with Palo Alto up as much as 17% and CrowdStrike, Fortinet and Cloudflare up about 14–16%, while bitcoin and bank shares fell. Agencies said the advances were not an immediate, widespread threat, but investors priced in a multiyear upgrade cycle.",
+  "source": "https://www.businessinsider.com/cybersecurity-stocks-surge-after-nsas-encryption-warning-2026-12",
+  "close": 672.16,
+  "chg_1d": 0.89,
+  "chg_5d": null,
+  "chg_21d": null,
+  "note": ""
+ },
+ {
   "date": "2026-12-04",
-  "label": "Jobs -6K, NVDA -8%",
-  "category": "Fed/Macro",
-  "writeup": "November payrolls fell by 6,000 against expectations of about +86,000, and the unemployment rate dipped to 4.0%. Nvidia fell 7.8% on OpenAI revenue concerns and a delayed 10-Q filing, and the Nasdaq fell 2.4%. With the FOMC meeting on Dec 8–9 and CPI on Dec 10, this is where the market stands now.",
-  "source": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+  "label": "OpenAI revenue fears",
+  "category": "AI/Tech",
+  "writeup": "The Wall Street Journal reported late Thursday that OpenAI's annualized revenue had stalled near $50 billion at the end of November, almost 20% below its internal fourth-quarter target, after a muted launch of GPT-6.2. The report hit the AI trade on Friday: the Nasdaq fell 2.4%, and AI suppliers sold off with it, including Nvidia down 7.8% and neocloud names such as CoreWeave down about 12%. The move revived doubts about whether huge AI spending is producing matching commercial returns.",
+  "source": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
   "close": 654.41,
   "chg_1d": -2.64,
   "chg_5d": null,
