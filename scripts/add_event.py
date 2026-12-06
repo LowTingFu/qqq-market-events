@@ -56,7 +56,10 @@ def main():
             ap.error(f"--{f} is required when adding")
     events = [e for e in events if not (e["date"] == a.date and e["label"] == a.label)]
     ev = dict(date=a.date, label=a.label, category=a.category, writeup=a.writeup, source=a.source)
-    ev.update(common.event_stats(a.date, rows))
+    try:
+        ev.update(common.event_stats(a.date, rows))
+    except ValueError as err:
+        sys.exit(f"error: {err}")
     ev["note"] = a.note
     events.append(ev)
     common.save("events.json", common.recompute_events(events, rows))
