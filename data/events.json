@@ -658,5 +658,17 @@
   "chg_5d": null,
   "chg_21d": null,
   "note": ""
+ },
+ {
+  "date": "2026-12-09",
+  "label": "Fed hikes again",
+  "category": "Fed/Macro",
+  "writeup": "The Fed raised rates a quarter point to 4-4.25% in a 12-0 vote, citing elevated inflation, and its dot plot pointed to at least two more hikes in 2027. Stocks fell sharply after the decision before recovering to close slightly higher, helped by chip stocks. It confirms the Fed is still tightening into 2027, a headwind for richly valued tech.",
+  "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+  "close": 653.69,
+  "chg_1d": 0.61,
+  "chg_5d": null,
+  "chg_21d": null,
+  "note": ""
  }
 ]
