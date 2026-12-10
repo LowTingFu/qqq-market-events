@@ -670,5 +670,17 @@
   "chg_5d": null,
   "chg_21d": null,
   "note": ""
+ },
+ {
+  "date": "2026-12-10",
+  "label": "CPI, AI selloff",
+  "category": "AI/Tech",
+  "writeup": "A day after the Fed's rate hike, November CPI showed inflation stuck at 3.7% a year, and Nvidia-backed Nscale paused a data center tied to Anthropic, hitting the AI trade. Nvidia fell more than 5% and QQQ dropped about 3.2%, with the Nasdaq at its lowest close since the Nov 20 correction low. It puts the late-November rebound in doubt as rate-hike and AI-funding fears combine.",
+  "source": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
+  "close": 632.6,
+  "chg_1d": -3.23,
+  "chg_5d": null,
+  "chg_21d": null,
+  "note": ""
  }
 ]
