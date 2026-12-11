@@ -6,9 +6,10 @@
   "label": "FTD",
   "ixic_close": 23334.34,
   "ixic_date": "2026-12-10",
-  "dist_days": 1,
+  "dist_days": 2,
   "dist_dates": [
-   "2026-12-07"
+   "2026-12-07",
+   "2026-12-10"
   ]
  },
  "markers": [
