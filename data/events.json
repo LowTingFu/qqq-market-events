@@ -682,5 +682,17 @@
   "chg_5d": 5.5,
   "chg_21d": null,
   "note": ""
+ },
+ {
+  "date": "2026-12-17",
+  "label": "Lutnick Nvidia rally",
+  "category": "AI/Tech",
+  "writeup": "QQQ surged 4.45% (with the Nasdaq Composite up 4.1% and Nvidia up 12%) after Commerce Secretary Howard Lutnick testified to the Senate Banking Committee that it was 'unlikely' Nvidia's AI chips flowed directly to China. The remarks eased near-term pressure on Nvidia and sparked an 8.6% jump in the Philadelphia Semiconductor Index, lifting all three major indexes back into positive territory for 2026. Even after the rebound, the Nasdaq 100 remains more than 12% below its all-time high as government probes and export-control risks linger.",
+  "source": "https://www.nbcnews.com/business/markets/tech-stocks-gain-15-trillion-value-lutnick-says-unlikely-nvidia-chips-rcna615198",
+  "close": 667.39,
+  "chg_1d": 4.45,
+  "chg_5d": null,
+  "chg_21d": null,
+  "note": ""
  }
 ]
