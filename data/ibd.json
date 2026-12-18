@@ -1,12 +1,12 @@
 {
  "current": {
-  "status": "Market in correction",
-  "since": "2026-12-10",
+  "status": "Confirmed uptrend",
+  "since": "2026-12-18",
   "origin": "IBD published",
-  "label": "Correction",
+  "label": "FTD",
   "ixic_close": 24888.18,
   "ixic_date": "2026-12-18",
-  "dist_days": null,
+  "dist_days": 0,
   "dist_dates": []
  },
  "markers": [
@@ -529,6 +529,16 @@
    "source": "https://www.investors.com/market-trend/the-big-picture/dow-jones-sp500-nasdaq-inflation-nvdia-huang-nvda-stock/",
    "ixic_close": 23334.34,
    "ixic_chg": -3.03
+  },
+  {
+   "date": "2026-12-18",
+   "label": "FTD",
+   "status": "Confirmed uptrend",
+   "origin": "IBD published",
+   "writeup": "Nasdaq rose 1.9% and S&P 500 gained 1.5% on higher volume on triple-witching Friday to cap a three-day rebound; IBD's Dec 18 Big Picture says the rally prompted a bullish shift (rest paywalled), and IBD-follower reposts on X report recommended exposure was raised to 40–60% following the Dec 16–17 follow-through days (20–40%).",
+   "source": "https://www.investors.com/market-trend/the-big-picture/dow-jones-stock-market-rallies-nasdaq-triggers-shift-holiday-week-pce-inflation-data/",
+   "ixic_close": 24888.18,
+   "ixic_chg": 1.92
   }
  ]
 }
