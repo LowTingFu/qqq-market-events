@@ -23,6 +23,8 @@ No build step: `index.html`, `app.js`, `style.css`, vendored TradingView Lightwe
 
 `.github/workflows/refresh-data.yml` runs at **22:30 UTC Mon-Fri** (about 6:30 AM SGT, after the US close) and on demand (Actions tab > Refresh data > Run workflow, or `gh workflow run refresh-data.yml`). It runs `scripts/update_data.py`, which pulls QQQ, ^IXIC and ^GSPC from Yahoo Finance via yfinance, rewrites `data/prices.json`, recomputes every event's move stats (so 5d/21d fill in as days pass) and the computed IBD markers/status, then commits only if something changed. GitHub Pages redeploys from `main` on every push.
 
+The refresh refuses to write if Yahoo returns a stale or truncated series: QQQ must keep every stored trading day and must not move `last_close_date` backwards, and ^IXIC / ^GSPC must not end before the stored IBD date or disagree with QQQ's latest session. A stale fetch exits non-zero so the scheduled workflow fails visibly and leaves `data/prices.json`, `data/events.json`, and `data/ibd.json` unchanged; the next successful run can catch up. In-place revisions of an already-saved bar (for example a partial session later replaced by the settled close) are still allowed.
+
 Note: GitHub pauses scheduled workflows after 60 days without repository activity; the daily data commits keep it active.
 
 ## Adding / removing events
@@ -44,6 +46,7 @@ Categories: `Fed/Macro`, `Crisis`, `AI/Tech`, `Policy/Geopolitics`, `Market turn
 ```bash
 python3 -m http.server 8000   # then open http://localhost:8000
 pip install -r requirements.txt && python scripts/update_data.py   # manual refresh
+python -m unittest discover -s tests -v                           # refresh guards
 ```
 
 Write-ups were researched by an AI assistant; most 2025-2026 facts come from search summaries, so verify before relying on them. Not investment advice.
