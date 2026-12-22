@@ -694,5 +694,17 @@
   "chg_5d": null,
   "chg_21d": null,
   "note": ""
+ },
+ {
+  "date": "2026-12-22",
+  "label": "Chip-export bill",
+  "category": "Policy/Geopolitics",
+  "writeup": "The House passed the Export Controls Modernization Act 331-0 after earlier Senate passage, tightening limits on AI chip exports to countries including China. Nvidia fell 4.6% and AMD 5.8%, the Nasdaq dropped 1.1% and QQQ about 1.3%, ending a four-day rebound. It puts China export risk back at the centre of the AI chip trade just after the market's December follow-through.",
+  "source": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/",
+  "close": 669.19,
+  "chg_1d": -1.3,
+  "chg_5d": null,
+  "chg_21d": null,
+  "note": ""
  }
 ]
