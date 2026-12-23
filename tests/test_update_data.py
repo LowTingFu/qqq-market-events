@@ -52,6 +52,11 @@ def _index_frame(last, extra_dates=()):
     return _ohlcv(dates, close=10000.0, volume=2_000_000_000)
 
 
+def _next_business_day(iso_date):
+    """Next weekday after a stored session date (Friday -> Monday)."""
+    return (pd.Timestamp(iso_date) + pd.offsets.BDay(1)).strftime("%Y-%m-%d")
+
+
 class RefreshGuardTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
@@ -82,7 +87,8 @@ class RefreshGuardTests(unittest.TestCase):
         self.assertEqual(before, after)
 
     def test_current_fetch_rewrites_without_dropping_days(self):
-        update_data.refresh(self.qqq, self.ixic, self.gspc, now=pd.Timestamp("2026-12-19T22:30:00Z"))
+        now = pd.Timestamp(self.prices["last_close_date"] + "T22:30:00Z")
+        update_data.refresh(self.qqq, self.ixic, self.gspc, now=now)
         prices = json.loads((self.data_dir / "prices.json").read_text())
         self.assertEqual(prices["last_close_date"], self.prices["last_close_date"])
         self.assertEqual(len(prices["rows"]), len(self.prices["rows"]))
@@ -91,7 +97,8 @@ class RefreshGuardTests(unittest.TestCase):
         self.assertEqual(ibd["current"]["ixic_date"], self.prices["last_close_date"])
 
     def test_appends_new_trading_day(self):
-        new_day = "2026-12-21"
+        new_day = _next_business_day(self.prices["last_close_date"])
+        self.assertGreater(new_day, self.prices["last_close_date"])
         qqq = pd.concat([self.qqq, _ohlcv([new_day], close=680.0, volume=50_000_000)])
         ixic = pd.concat([self.ixic, _ohlcv([new_day], close=25000.0, volume=3_000_000_000)])
         gspc = pd.concat([self.gspc, _ohlcv([new_day], close=6000.0, volume=3_000_000_000)])
@@ -115,7 +122,7 @@ class RefreshGuardTests(unittest.TestCase):
         self.assertEqual(len(prices["rows"]), len(self.prices["rows"]))
 
     def test_stale_qqq_fetch_does_not_drop_saved_day(self):
-        """Reproduces 7d393dd: Yahoo QQQ ended on the prior session and dropped 2026-12-18."""
+        """Stale Yahoo QQQ ended on the prior stored session and must not drop that day."""
         before = self._snapshot()
         stale_qqq = self.qqq.iloc[:-1]
         with self.assertRaises(SystemExit) as ctx:
