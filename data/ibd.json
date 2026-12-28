@@ -4,10 +4,12 @@
   "since": "2026-12-18",
   "origin": "IBD published",
   "label": "FTD",
-  "ixic_close": 25187.15,
-  "ixic_date": "2026-12-24",
-  "dist_days": 0,
-  "dist_dates": []
+  "ixic_close": 25090.63,
+  "ixic_date": "2026-12-28",
+  "dist_days": 1,
+  "dist_dates": [
+   "2026-12-28"
+  ]
  },
  "markers": [
   {
