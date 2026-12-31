@@ -1,14 +1,15 @@
 {
  "current": {
-  "status": "Confirmed uptrend",
-  "since": "2026-12-18",
-  "origin": "IBD published",
-  "label": "FTD",
-  "ixic_close": 24729.82,
-  "ixic_date": "2026-12-30",
-  "dist_days": 1,
+  "status": "Uptrend under pressure",
+  "since": "2026-12-30",
+  "origin": "computed",
+  "label": "Under pressure",
+  "ixic_close": 24493.17,
+  "ixic_date": "2026-12-31",
+  "dist_days": 2,
   "dist_dates": [
-   "2026-12-28"
+   "2026-12-28",
+   "2026-12-30"
   ]
  },
  "markers": [
@@ -541,6 +542,16 @@
    "source": "https://www.investors.com/market-trend/the-big-picture/dow-jones-stock-market-rallies-nasdaq-triggers-shift-holiday-week-pce-inflation-data/",
    "ixic_close": 24888.18,
    "ixic_chg": 1.92
+  },
+  {
+   "date": "2026-12-30",
+   "label": "Under pressure",
+   "status": "Uptrend under pressure",
+   "origin": "computed",
+   "writeup": "5 Nasdaq distribution days in the last 21 sessions (computed).",
+   "source": null,
+   "ixic_close": 24729.82,
+   "ixic_chg": -0.83
   }
  ]
 }
